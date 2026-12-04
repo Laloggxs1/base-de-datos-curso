@@ -1,6 +1,6 @@
 -- Actividad 16 — Ranking, cuantiles y LAG
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 -- Carga incremental con identificadores estables: repetirla no duplica eventos.
 INSERT INTO core.transactions(transaction_id,account_id,tx_type,amount,tx_timestamp,description)

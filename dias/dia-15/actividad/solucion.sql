@@ -1,6 +1,6 @@
 -- Actividad 15 — Ventanas de comparación y volumen acumulado
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 -- Una fila por evento: la media se calcula dentro de cada cuenta.
 SELECT t.transaction_id,a.account_number,t.tx_timestamp,t.amount,

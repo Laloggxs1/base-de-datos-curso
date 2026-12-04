@@ -1,6 +1,6 @@
 -- Actividad 24 — Auditoría CDC de cambios de balance
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE SCHEMA IF NOT EXISTS audit;
 CREATE TABLE IF NOT EXISTS audit.universal_cdc_ledger (

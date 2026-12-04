@@ -1,6 +1,6 @@
 -- Tarea 20 — Extensión de CYCLE y rutas seguras en grafos
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 -- Entrega principal: control de la jerarquía real de OmniBank.
 WITH RECURSIVE walk AS (

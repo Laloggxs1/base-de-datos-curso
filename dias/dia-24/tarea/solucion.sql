@@ -1,6 +1,6 @@
 -- Tarea 24 — Extensión de Auditoría CDC y guardia del ledger
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE OR REPLACE FUNCTION core.fn_guard_transaction_mutation() RETURNS trigger
 LANGUAGE plpgsql AS $$

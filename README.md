@@ -43,4 +43,4 @@ Jesús Eduardo Capetillo Castillo
 - [Scripts de práctica](integracion/README.md)
 - [Guía de Git](COMO_USAR_GIT.md)
 
-Los días 1–10 incluyen la transcripción y la corrección. Los días 11–14 incluyen la solución y su clave. Los días 15–28 se rehicieron con las claves de Moodle y se probaron en PGlite.
+Los días 1–10 incluyen la transcripción y la corrección. Los días 11–14 incluyen la solución y su clave. Las soluciones de los días 15–28 siguen las claves de Moodle. El SQL se probó en PGlite.

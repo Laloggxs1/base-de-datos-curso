@@ -43,7 +43,7 @@ Cada trabajo nuevo registra un commit de incorporación de la solución.
 
 ## Incorporaciones: días 15–28
 
-Cada rama registra la incorporación de la solución rehecha con base en la clave de Moodle.
+Cada rama tiene el commit de la solución. Las claves están enlazadas en cada entrega.
 
 | Rama | Commit |
 |---|---|

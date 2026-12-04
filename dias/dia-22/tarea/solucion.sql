@@ -1,6 +1,6 @@
 -- Tarea 22 — Extensión de PL/pgSQL para métricas reutilizables
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE OR REPLACE FUNCTION core.fn_account_tx_count(p_account_id uuid)
 RETURNS bigint LANGUAGE plpgsql STABLE AS $$

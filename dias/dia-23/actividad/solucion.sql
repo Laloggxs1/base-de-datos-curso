@@ -1,6 +1,6 @@
 -- Actividad 23 — Funciones escalares y procedimientos seguros
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE OR REPLACE FUNCTION core.fn_signed_amount(p_type core.tipo_transaccion,p_amount numeric)
 RETURNS numeric LANGUAGE sql IMMUTABLE STRICT AS $$

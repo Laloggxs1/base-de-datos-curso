@@ -1,6 +1,6 @@
 -- Tarea 19 — Extensión de Jerarquía explícita de unidades de revisión
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 WITH RECURSIVE lineage AS (
  SELECT unit_id,parent_unit_id,unit_name,0 AS depth

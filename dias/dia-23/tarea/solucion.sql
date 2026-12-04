@@ -1,6 +1,6 @@
 -- Tarea 23 — Extensión de Funciones escalares y procedimientos seguros
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE OR REPLACE PROCEDURE core.prc_record_withdrawal(p_account_id uuid,p_amount numeric)
 LANGUAGE plpgsql AS $$

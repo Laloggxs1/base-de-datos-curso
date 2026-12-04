@@ -1,6 +1,6 @@
 -- Tarea 21 — Extensión de Vistas y materialización de movimientos
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 SELECT indexname FROM pg_indexes
 WHERE schemaname='analytics' AND tablename='mv_monthly_account_volume'

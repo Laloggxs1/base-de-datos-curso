@@ -1,6 +1,6 @@
 -- Tarea 27 — Extensión de RBAC y seguridad por fila en cuentas
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 GRANT UPDATE (balance,updated_at) ON core.accounts TO omnibank_app;
 CREATE POLICY account_owner_update ON core.accounts FOR UPDATE TO omnibank_app

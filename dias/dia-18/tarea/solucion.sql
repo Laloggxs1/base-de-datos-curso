@@ -1,6 +1,6 @@
 -- Tarea 18 — Extensión de Agregaciones OLAP sobre dimensiones reales
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 SELECT GROUPING(currency,account_type) AS subtotal_level,
        currency, account_type, COUNT(*) AS account_count, SUM(balance) AS balance_total

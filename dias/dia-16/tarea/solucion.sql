@@ -1,6 +1,6 @@
 -- Tarea 16 — Extensión de Ranking, cuantiles y LAG
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 WITH monthly AS (
  SELECT account_id, date_trunc('month',tx_timestamp)::date AS month, SUM(amount) AS gross_volume

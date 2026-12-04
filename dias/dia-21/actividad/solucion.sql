@@ -1,6 +1,6 @@
 -- Actividad 21 — Vistas y materialización de movimientos
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE SCHEMA IF NOT EXISTS analytics;
 CREATE OR REPLACE VIEW analytics.vw_customer_activity AS

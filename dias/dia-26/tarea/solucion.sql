@@ -1,6 +1,6 @@
 -- Tarea 26 — Extensión de GIN, BRIN, GiST y refresco materializado
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 ANALYZE audit.universal_cdc_ledger;
 ANALYZE core.transactions;

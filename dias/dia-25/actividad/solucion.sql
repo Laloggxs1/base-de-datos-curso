@@ -1,6 +1,6 @@
 -- Actividad 25 — Planes de ejecución e índices B-tree
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 SELECT transaction_id,amount,tx_type,tx_timestamp FROM core.transactions
 WHERE account_id='aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa'

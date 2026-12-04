@@ -1,6 +1,6 @@
 -- Actividad 19 — Jerarquía explícita de unidades de revisión
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE TABLE IF NOT EXISTS core.review_units (
  unit_id integer PRIMARY KEY,

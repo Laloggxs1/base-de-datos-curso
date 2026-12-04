@@ -1,6 +1,6 @@
 -- Tarea 15 — Extensión de Ventanas de comparación y volumen acumulado
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 SELECT t.transaction_id, a.account_number, a.currency, t.amount,
        ROUND(AVG(t.amount) OVER (PARTITION BY t.account_id),2) AS account_average,

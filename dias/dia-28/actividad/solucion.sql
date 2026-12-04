@@ -1,6 +1,6 @@
 -- Actividad 28 — Cierre analítico: flujo registrado y velocidad
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE OR REPLACE VIEW analytics.vw_account_recorded_flow AS
 SELECT t.transaction_id,t.account_id,t.tx_timestamp,t.tx_type,t.amount,

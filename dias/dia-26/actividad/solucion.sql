@@ -1,6 +1,6 @@
 -- Actividad 26 — GIN, BRIN, GiST y refresco materializado
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE INDEX IF NOT EXISTS idx_cdc_payload_gin
 ON audit.universal_cdc_ledger USING gin(payload);

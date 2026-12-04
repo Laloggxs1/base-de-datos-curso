@@ -1,6 +1,6 @@
 -- Tarea 17 — Extensión de Marcos de ventana y exclusión
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 -- Entrega principal: extensión del reporte de ventanas sobre OmniBank.
 SELECT account_id, transaction_id, tx_timestamp, amount,

@@ -1,6 +1,6 @@
 -- Tarea 28 — Extensión de Cierre analítico: flujo registrado y velocidad
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE MATERIALIZED VIEW IF NOT EXISTS analytics.mv_customer_flow AS
 WITH account_counts AS (

@@ -1,6 +1,6 @@
 -- Actividad 22 — PL/pgSQL para métricas reutilizables
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE OR REPLACE FUNCTION core.fn_customer_gross(p_customer_id uuid)
 RETURNS numeric LANGUAGE plpgsql STABLE AS $$

@@ -1,6 +1,6 @@
 -- Actividad 17 — Marcos de ventana y exclusión
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 SELECT account_id, transaction_id, amount,
        SUM(amount) OVER (PARTITION BY account_id ORDER BY tx_timestamp, transaction_id

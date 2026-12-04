@@ -1,6 +1,6 @@
 -- Actividad 20 — CYCLE y rutas seguras en grafos
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 -- Catálogo real: ningún nodo debería quedar marcado como ciclo.
 WITH RECURSIVE walk AS (

@@ -1,6 +1,6 @@
 -- Tarea 25 — Extensión de Planes de ejecución e índices B-tree
 -- Jesús Eduardo Capetillo Castillo
--- Solución rehecha con base en la clave de Moodle.
+-- Referencia: clave de Moodle.
 
 CREATE INDEX IF NOT EXISTS idx_tx_withdrawal_50
 ON core.transactions(account_id,tx_timestamp DESC)
