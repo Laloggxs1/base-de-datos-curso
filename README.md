@@ -1,10 +1,8 @@
-# Base de Datos — OmniBank
+# Bases de Datos — OmniBank
 
-Trabajos de Jesús Eduardo Capetillo Castillo. Cuenta de GitHub: Laloggxs1.
+Jesús Eduardo Capetillo Castillo
 
-Este repositorio reúne 28 actividades y 28 tareas. Los días 1–10 conservan fotos, transcripciones originales y correcciones. Los días 11–14 incorporan las soluciones con su explicación. Los días 15–28 reúnen soluciones rehechas con base en las claves del curso y controles de ejecución. Las lecturas dudosas de las fotos originales se mantienen marcadas.
-
-## Trabajos
+## Actividades y tareas
 
 | Día | Actividad | Tarea |
 |---|---|---|
@@ -37,19 +35,12 @@ Este repositorio reúne 28 actividades y 28 tareas. Los días 1–10 conservan f
 | 27 | [Actividad 27](dias/dia-27/actividad/README.md) · rama `actividad-27` | [Tarea 27](dias/dia-27/tarea/README.md) · rama `tarea-27` |
 | 28 | [Actividad 28](dias/dia-28/actividad/README.md) · rama `actividad-28` | [Tarea 28](dias/dia-28/tarea/README.md) · rama `tarea-28` |
 
-## Cómo revisar el proceso
+## Archivos útiles
 
-En los días 1–10, cada rama actividad-01…actividad-10 y tarea-01…tarea-10 parte del mismo commit de organización y contiene dos commits del trabajo: solución inicial y corrección. main integra todas las ramas. Los commits se crearon al organizar esta entrega, sin modificar sus fechas para simular trabajo anterior.
+- [Checkpoint y orden para correr el SQL](CHECKPOINT.md)
+- [Historial por entrega](HISTORIAL.md)
+- [Transcripción de la libreta](evidencias/transcripcion_original.pdf)
+- [Scripts de práctica](integracion/README.md)
+- [Guía de Git](COMO_USAR_GIT.md)
 
-Los días 11–14 tienen un commit de incorporación por trabajo, sin un intento previo inventado. La rama `checkpoint-omnibank` conserva el [checkpoint de continuidad](CHECKPOINT.md).
-
-La guía del curso indica que GitHub muestra el proceso y no exige una cantidad de ramas o commits para obtener puntos. En los días 1–10, los dos commits por trabajo permiten comparar el intento y la corrección, como se planteó al organizar la entrega.
-
-- `original.txt`: lo que se pudo leer en las fotos; contiene errores e incompletos reales.
-- `README.md`: respuesta corregida, cambios y referencia.
-- `solucion.sql`: código corregido, cuando el trabajo contiene SQL.
-- [PDF original](evidencias/transcripcion_original.pdf): transcripción conjunta.
-- [Ejecución y diferencias entre etapas](integracion/README.md): orden de los scripts y datos didácticos de comprobación.
-- [Uso de Git](COMO_USAR_GIT.md): comandos para revisar o actualizar un trabajo.
-
-Cada entrega de los días 15–28 tiene una rama con su commit de incorporación y se integra en main. Los README enlazan el material de Moodle y explican los controles.
+Los días 1–10 incluyen la transcripción y la corrección. Los días 11–14 incluyen la solución y su clave. Los días 15–28 se rehicieron con las claves de Moodle y se probaron en PGlite.

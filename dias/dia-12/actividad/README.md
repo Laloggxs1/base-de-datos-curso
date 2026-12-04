@@ -2,12 +2,6 @@
 
 Comparo cada movimiento con el promedio de su propia cuenta mediante una subconsulta correlacionada. NOT EXISTS encuentra cuentas sin movimientos sin confundir esa ausencia con su estado activo.
 
-[Solución SQL](solucion.sql). Ejecutar después del checkpoint, en una base de práctica.
-
-## Registro del trabajo
-
-Solución incorporada a esta entrega. Para este trabajo no se proporcionó una foto o transcripción de un intento anterior; el historial registra la incorporación de la solución disponible.
-
-## Referencia
+[SQL](solucion.sql) · [Orden de ejecución](../../../CHECKPOINT.md)
 
 [Clave Act. Día 12 en Moodle](https://moodle.umsa.edu.mx/mod/resource/view.php?id=25659).
