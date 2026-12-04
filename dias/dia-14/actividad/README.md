@@ -10,4 +10,4 @@ Solución incorporada a esta entrega. Para este trabajo no se proporcionó una f
 
 ## Referencia
 
-[Archivo de referencia](https://github.com/Enriquee17/OmniBank/blob/main/Actividad-14.sql).
+[Clave Act. Día 14 en Moodle](https://moodle.umsa.edu.mx/mod/resource/view.php?id=25663).
