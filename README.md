@@ -2,7 +2,7 @@
 
 Trabajos de Jesús Eduardo Capetillo Castillo. Cuenta de GitHub: Laloggxs1.
 
-Este repositorio reúne 14 actividades y 14 tareas. Los días 1–10 conservan fotos, transcripciones originales y correcciones. Los días 11–14 incorporan las soluciones con su explicación. Las lecturas dudosas de las fotos originales se mantienen marcadas.
+Este repositorio reúne 28 actividades y 28 tareas. Los días 1–10 conservan fotos, transcripciones originales y correcciones. Los días 11–14 incorporan las soluciones con su explicación. Los días 15–28 reúnen soluciones rehechas con base en las claves del curso y controles de ejecución. Las lecturas dudosas de las fotos originales se mantienen marcadas.
 
 ## Trabajos
 
@@ -22,6 +22,20 @@ Este repositorio reúne 14 actividades y 14 tareas. Los días 1–10 conservan f
 | 12 | [Actividad 12](dias/dia-12/actividad/README.md) · rama `actividad-12` | [Tarea 12](dias/dia-12/tarea/README.md) · rama `tarea-12` |
 | 13 | [Actividad 13](dias/dia-13/actividad/README.md) · rama `actividad-13` | [Tarea 13](dias/dia-13/tarea/README.md) · rama `tarea-13` |
 | 14 | [Actividad 14](dias/dia-14/actividad/README.md) · rama `actividad-14` | [Tarea 14](dias/dia-14/tarea/README.md) · rama `tarea-14` |
+| 15 | [Actividad 15](dias/dia-15/actividad/README.md) · rama `actividad-15` | [Tarea 15](dias/dia-15/tarea/README.md) · rama `tarea-15` |
+| 16 | [Actividad 16](dias/dia-16/actividad/README.md) · rama `actividad-16` | [Tarea 16](dias/dia-16/tarea/README.md) · rama `tarea-16` |
+| 17 | [Actividad 17](dias/dia-17/actividad/README.md) · rama `actividad-17` | [Tarea 17](dias/dia-17/tarea/README.md) · rama `tarea-17` |
+| 18 | [Actividad 18](dias/dia-18/actividad/README.md) · rama `actividad-18` | [Tarea 18](dias/dia-18/tarea/README.md) · rama `tarea-18` |
+| 19 | [Actividad 19](dias/dia-19/actividad/README.md) · rama `actividad-19` | [Tarea 19](dias/dia-19/tarea/README.md) · rama `tarea-19` |
+| 20 | [Actividad 20](dias/dia-20/actividad/README.md) · rama `actividad-20` | [Tarea 20](dias/dia-20/tarea/README.md) · rama `tarea-20` |
+| 21 | [Actividad 21](dias/dia-21/actividad/README.md) · rama `actividad-21` | [Tarea 21](dias/dia-21/tarea/README.md) · rama `tarea-21` |
+| 22 | [Actividad 22](dias/dia-22/actividad/README.md) · rama `actividad-22` | [Tarea 22](dias/dia-22/tarea/README.md) · rama `tarea-22` |
+| 23 | [Actividad 23](dias/dia-23/actividad/README.md) · rama `actividad-23` | [Tarea 23](dias/dia-23/tarea/README.md) · rama `tarea-23` |
+| 24 | [Actividad 24](dias/dia-24/actividad/README.md) · rama `actividad-24` | [Tarea 24](dias/dia-24/tarea/README.md) · rama `tarea-24` |
+| 25 | [Actividad 25](dias/dia-25/actividad/README.md) · rama `actividad-25` | [Tarea 25](dias/dia-25/tarea/README.md) · rama `tarea-25` |
+| 26 | [Actividad 26](dias/dia-26/actividad/README.md) · rama `actividad-26` | [Tarea 26](dias/dia-26/tarea/README.md) · rama `tarea-26` |
+| 27 | [Actividad 27](dias/dia-27/actividad/README.md) · rama `actividad-27` | [Tarea 27](dias/dia-27/tarea/README.md) · rama `tarea-27` |
+| 28 | [Actividad 28](dias/dia-28/actividad/README.md) · rama `actividad-28` | [Tarea 28](dias/dia-28/tarea/README.md) · rama `tarea-28` |
 
 ## Cómo revisar el proceso
 
@@ -38,4 +52,4 @@ La guía del curso indica que GitHub muestra el proceso y no exige una cantidad 
 - [Ejecución y diferencias entre etapas](integracion/README.md): orden de los scripts y datos didácticos de comprobación.
 - [Uso de Git](COMO_USAR_GIT.md): comandos para revisar o actualizar un trabajo.
 
-Las claves completas de Moodle se conservaron como respaldo local. Aquí se enlazan y se documentan las correcciones, sin copiar sus rúbricas completas.
+Cada entrega de los días 15–28 tiene una rama con su commit de incorporación y se integra en main. Los README enlazan el material de Moodle y explican los controles.

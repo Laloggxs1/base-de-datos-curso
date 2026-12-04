@@ -40,3 +40,38 @@ Cada trabajo nuevo registra un commit de incorporación de la solución.
 | actividad-14 | [f0e080a](https://github.com/Laloggxs1/base-de-datos-curso/commit/f0e080a3b5ae46ee7bb628efe6cb45b6cda36f62) |
 | tarea-14 | [f2bbe24](https://github.com/Laloggxs1/base-de-datos-curso/commit/f2bbe2491bf2dd27ddfba45ea87e3e2657e03db6) |
 | checkpoint-omnibank | [df04f25](https://github.com/Laloggxs1/base-de-datos-curso/commit/df04f2565cc235556958e1dc499313e15ded7a47) |
+
+## Incorporaciones: días 15–28
+
+Cada rama registra la incorporación de la solución rehecha con base en la clave de Moodle.
+
+| Rama | Commit |
+|---|---|
+| actividad-15 | [a9a5358](https://github.com/Laloggxs1/base-de-datos-curso/commit/a9a5358dfb30a4b62156403b6e64919d5432e9f4) |
+| tarea-15 | [736a04a](https://github.com/Laloggxs1/base-de-datos-curso/commit/736a04a1bdde9956aede4ba3d8075250883bb70f) |
+| actividad-16 | [91ceba5](https://github.com/Laloggxs1/base-de-datos-curso/commit/91ceba5c4addfe080edf8f9b230e7117e489cf08) |
+| tarea-16 | [0acd0c0](https://github.com/Laloggxs1/base-de-datos-curso/commit/0acd0c04e893e2a3e3d3a00722cfa7d469efc14c) |
+| actividad-17 | [4b158ea](https://github.com/Laloggxs1/base-de-datos-curso/commit/4b158ea9148a20a541b7278572790c3340ba1648) |
+| tarea-17 | [797cc1a](https://github.com/Laloggxs1/base-de-datos-curso/commit/797cc1ace38513087ab380f63d4293138e7252c1) |
+| actividad-18 | [c1b12e2](https://github.com/Laloggxs1/base-de-datos-curso/commit/c1b12e2ef96323af1f286cf508be042a2e4acdd9) |
+| tarea-18 | [4888163](https://github.com/Laloggxs1/base-de-datos-curso/commit/48881630169cf9de0bacbcaf9d7f69d118a053bf) |
+| actividad-19 | [b99282f](https://github.com/Laloggxs1/base-de-datos-curso/commit/b99282feafde1c8ffb8ecfb4122c31962eed4b96) |
+| tarea-19 | [7e7367b](https://github.com/Laloggxs1/base-de-datos-curso/commit/7e7367b89dd1193e15e89deb9e0c2432c38f15a5) |
+| actividad-20 | [abe6f74](https://github.com/Laloggxs1/base-de-datos-curso/commit/abe6f74e7477b5fe27d82a32bfe804c1a75d44d7) |
+| tarea-20 | [d744af1](https://github.com/Laloggxs1/base-de-datos-curso/commit/d744af1c7254d451aceb2bf20baf58b7ea689d7f) |
+| actividad-21 | [b76dec2](https://github.com/Laloggxs1/base-de-datos-curso/commit/b76dec2d67f5552a47f2d333be4acbe4521a3a4d) |
+| tarea-21 | [401f056](https://github.com/Laloggxs1/base-de-datos-curso/commit/401f0567e2e07b0dddddce94402f394cafe357a7) |
+| actividad-22 | [672f9a0](https://github.com/Laloggxs1/base-de-datos-curso/commit/672f9a0ae94281e3b0e171e762f3b67ffb69a717) |
+| tarea-22 | [f24cb3c](https://github.com/Laloggxs1/base-de-datos-curso/commit/f24cb3c26068e5d5c2f1652521ff9ab9f0c2bcf7) |
+| actividad-23 | [9904341](https://github.com/Laloggxs1/base-de-datos-curso/commit/99043418f38e0c423e453471851b94e7eb6650b7) |
+| tarea-23 | [ebf1041](https://github.com/Laloggxs1/base-de-datos-curso/commit/ebf1041e1e2050d7501e158e76b7b0dcebdac808) |
+| actividad-24 | [9dbd7dc](https://github.com/Laloggxs1/base-de-datos-curso/commit/9dbd7dc41a17ad482cdc7a9419b7fae5ad79b5e7) |
+| tarea-24 | [20ae23b](https://github.com/Laloggxs1/base-de-datos-curso/commit/20ae23b5d5fd58b2ba37a740ad870b00cbaec916) |
+| actividad-25 | [1f879bf](https://github.com/Laloggxs1/base-de-datos-curso/commit/1f879bf262d51b1c8c3e3fce5f882f99096ceb3d) |
+| tarea-25 | [49862ac](https://github.com/Laloggxs1/base-de-datos-curso/commit/49862aceb0a64543c415527021a33df6b3f0e1fa) |
+| actividad-26 | [2dd6c35](https://github.com/Laloggxs1/base-de-datos-curso/commit/2dd6c3577f1c7ec750669827a41386c59a8cbdee) |
+| tarea-26 | [ca5e9d1](https://github.com/Laloggxs1/base-de-datos-curso/commit/ca5e9d1a50a7fcb770cf39734272d66a1ec86d56) |
+| actividad-27 | [c25d725](https://github.com/Laloggxs1/base-de-datos-curso/commit/c25d725a62cc0f1c87974a6f77e452e6e0ca1fcd) |
+| tarea-27 | [ed4519e](https://github.com/Laloggxs1/base-de-datos-curso/commit/ed4519e92a1b7d3f224ceccd1b8d5aba5a287074) |
+| actividad-28 | [d1c4505](https://github.com/Laloggxs1/base-de-datos-curso/commit/d1c4505c3f9ed9d92e64775dded32cd67364fcba) |
+| tarea-28 | [255eabc](https://github.com/Laloggxs1/base-de-datos-curso/commit/255eabc4ebd9dc8432c7f03a6a4b5a60a470f74b) |
